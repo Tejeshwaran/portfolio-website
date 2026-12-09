@@ -100,7 +100,7 @@ export const translations = {
       groups: [
         { title: "Web development", description: "Responsive interfaces and full-stack applications with an eye for clarity and usability." },
         { title: "Data & insights", description: "From cleaning and exploring data to dashboards that make findings easier to act on." },
-        { title: "Visual storytelling", description: "Editing and visual work that communicates ideas with rhythm and purpose." },
+        { title: "AI Engineering", description: "Building and testing AI assistants that answer questions using documents. I’m also exploring how AI agents use tools." },
       ],
     },
     experience: {
@@ -236,7 +236,7 @@ export const translations = {
       groups: [
         { title: "Webentwicklung", description: "Responsive Oberflächen und Full-Stack-Anwendungen mit Blick auf Klarheit und Bedienbarkeit." },
         { title: "Daten & Erkenntnisse", description: "Von der Datenaufbereitung bis zu Dashboards, die Erkenntnisse greifbar machen." },
-        { title: "Visuelles Storytelling", description: "Schnitt und visuelle Gestaltung, die Ideen mit Rhythmus und Ziel vermitteln." },
+        { title: "AI Engineering", description: "Ich entwickle und teste KI-Assistenten für Fragen zu Dokumenten. Dabei erkunde ich, wie KI-Agenten Werkzeuge nutzen." },
       ],
     },
     experience: {

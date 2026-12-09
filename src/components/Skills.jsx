@@ -3,7 +3,7 @@ import { useLanguage } from "../i18n/languageContext";
 const stacks = [
   ["React", "Vue.js", "JavaScript", "HTML & CSS", "Tailwind CSS", "Node.js", "Express", "MongoDB"],
   ["Python", "SQL", "Excel", "Tableau", "Power BI", "Pandas", "AWS"],
-  ["Premiere Pro", "After Effects", "DaVinci Resolve"],
+  ["Python", "ML Fundamentals", "Prompt Engineering", "LLM APIs", "RAG", "LLM Evaluation", "Agentic AI"],
 ];
 
 function Skills() {
